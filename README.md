@@ -10,3 +10,7 @@ Linting is the process of running a program that will analyse code for potential
 ## Notes
 - Prettier is set as the default formatter.
 - Code will auto-format on save.
+- This setting configures Prettier to use single quotes (') instead of double quotes (") for string literals. Example, 'ThinkBridge' instead of "ThinkBridge".
+- This setting ensures that Prettier adds semicolons (;) at the end of every statement.
+- This setting specifies the number of spaces in a single indentation level.
+- A trailing comma is a comma placed after the last item in a list or object. For example, { a: 1, b: 2, }.
